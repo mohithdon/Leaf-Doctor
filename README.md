@@ -3,7 +3,7 @@
 🌐 **Live Demo:** [Open Leaf Doctor](https://leaf-doctor-25s25tqq686bvsuqt6d9b3.streamlit.app/)
 ## 🖥️ Application Preview
 
-![Leaf Doctor Dashboard](screenshots/leaf-doctor-dashboard.png)
+![Leaf Doctor Dashboard](SCREENSHOTS/DASHBOARD%20LEAFDOCTOR.png)
 
 Leaf Doctor is a deep learning-based web application that identifies plant diseases from leaf images using **MobileNetV2 Transfer Learning** and **Streamlit**.
 
