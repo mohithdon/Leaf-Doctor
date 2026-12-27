@@ -1,6 +1,6 @@
-🌐 **Live Demo:** https://leaf-doctor-25s25tqq686bvsuqt6d9b3.streamlit.app/
-
 # 🌿 Leaf Doctor – AI-Powered Plant Disease Detection
+
+🌐 **Live Demo:** [Open Leaf Doctor](https://leaf-doctor-25s25tqq686bvsuqt6d9b3.streamlit.app/)
 
 Leaf Doctor is a deep learning-based web application that identifies plant diseases from leaf images using **MobileNetV2 Transfer Learning** and **Streamlit**.
 
